@@ -44,7 +44,7 @@
       --surface: #c0c0c0;
       --border: #808080;
       --fg: #000000;
-      --muted: #444444;
+      --muted: #222222;
       --amber: #000080;
       --amber-hover: #0000aa;
       --amber-bg: #c0c0c0;
@@ -170,9 +170,11 @@
       font-size: 2.5rem;
       font-weight: bold;
       letter-spacing: 0;
+      color: #ffffff;
+      text-shadow: 2px 2px 0 #000000;
     }
 
-    [data-theme="ancient"] h1 .accent { color: #000080; }
+    [data-theme="ancient"] h1 .accent { color: #ffff99; }
 
     .tagline {
       font-size: 1.1rem;
@@ -334,7 +336,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      cursor: pointer;
+      cursor: default;
       font-weight: bold;
       line-height: 1;
     }
@@ -344,37 +346,15 @@
       font-size: 0.8rem;
     }
 
-    /* Ancient mode: hide the normal badge, tagline is styled differently */
     [data-theme="ancient"] .tagline {
-      font-size: 0.85rem;
-      color: #000;
-      text-align: left;
+      font-size: 0.9rem;
+      color: #ffffff;
+      text-align: center;
+      text-shadow: 1px 1px 0 #000000;
     }
 
-    /* ============================================================
-       Score Preview — only Modern
-    ============================================================ */
-    .score-preview {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1rem 1.5rem;
-      margin-bottom: 2rem;
-      font-size: 0.82rem;
-      color: var(--muted);
-      max-width: 26rem;
-      margin-left: auto;
-      margin-right: auto;
-      text-align: left;
-    }
-
-    .score-preview-title { color: var(--fg); font-weight: 700; margin-bottom: 0.4rem; font-size: 0.9rem; }
-    .score-preview-level { color: var(--amber); font-weight: 600; font-size: 1rem; margin-bottom: 0.4rem; }
-    .score-preview ul { list-style: none; }
-    .score-preview li { padding: 0.1rem 0; }
-
-    [data-theme="ancient"] .score-preview {
-      display: none;
+    [data-theme="ancient"] .tagline a {
+      color: #ffff99 !important;
     }
   </style>
 </head>
